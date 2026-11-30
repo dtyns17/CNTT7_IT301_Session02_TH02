@@ -1,8 +1,3 @@
-"""Nghiệp vụ kho sách của nhà sách Fahasa chi nhánh Nguyễn Huệ.
-
-Mỗi đầu sách là một list: [mã sách, tên sách, số cuốn tồn, giá bán (đồng)].
-"""
-
 SAMPLE_BOOKS = [
     ["FB001", "Đắc Nhân Tâm", 12, 86000],
     ["FB002", "Nhà Giả Kim", 25, 79000],
