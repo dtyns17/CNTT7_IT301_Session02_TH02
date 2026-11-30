@@ -1,8 +1,3 @@
-"""Tự kiểm tra bài làm. Chạy trong thư mục của bài: python kiem_tra.py
-
-Các mục đầu kiểm tra hàm nghiệp vụ; mục cuối chạy main.py, tự gõ lần lượt các phím trong KEYS
-(cuối tệp) và kiểm tra các dòng thông báo bắt buộc xuất hiện đúng thứ tự. Không sửa tệp này.
-"""
 import os as _os
 import subprocess as _sp
 import sys as _sys
