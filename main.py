@@ -1,4 +1,3 @@
-"""Chương trình menu dòng lệnh cho kho sách Fahasa. Chạy: python main.py"""
 from kho_sach import make_books, money, format_book, stock_summary, find_book, add_stock, add_book, sell_book, top_stock
 
 
